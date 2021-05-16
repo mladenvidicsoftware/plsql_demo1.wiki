@@ -8,7 +8,7 @@ Task description: Stored procedure should have next input parameters:
 * STRING 
 * DELIMITER //any symbol or string 
 * STRING_NUMBER //number of substring to be returned
-<br>
+
 Example: <br>
 STRING => ‘one,two,three’, STRING => ‘e’, STRING_NUMBER => null 
 <br>
@@ -16,8 +16,9 @@ Output have to be: ‘on’ ‘,two,thr’ ‘’
 <br>
 If STRING_NUMBER => 2, output shall be: ‘,two,thr’ Result cannot have following '' in result, except it is part of the part of the input string between two successive delimiters.
 <br>
+<br>
 Solution gives several procedures: One iterative that shreds input string by delimiter string, by null or integer index parameter. Another procedure that resursivelly solves same task. Third procedure in the solution result returns as table or variable array type that contains the list of shredded parts.
-
+<br>
 ## Solution for Oracle SQL Plus:
 
 Start in SQLPlus sql script file (by @file.sql or 'start file.sql'):
