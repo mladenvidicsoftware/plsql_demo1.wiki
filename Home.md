@@ -26,8 +26,8 @@ Start in SQLPlus sql script file (by @file.sql or 'start file.sql'):
 
 Test results can be viewed in result spool file:
 * Solution1_test_output_v2.sql
-<br>
-<br>
+
+
 MV
 
 
