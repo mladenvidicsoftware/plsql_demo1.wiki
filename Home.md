@@ -12,9 +12,11 @@ Solution gives several procedures: One iterative that shreds input string by del
 
 ## Solution for Oracle SQL Plus:
 
-@Solution1.sql
+Start in SQLPlus sql script file (by @file.sql or 'start file.sql'):
+Solution1.sql
 <br>
-view Solution1_test_output_v2.sql
+Test results can be viewed in result spool file:
+Solution1_test_output_v2.sql
 
 
 
