@@ -1,9 +1,9 @@
-# Plsql demo1
+# Plsql Demo1
 
-## Description
+## Demo Description
 
-This demo demonstrates several different solutions for the next programming task in Oracle PLSQL language. <br>
-Task: Create stored procedure to return sub-strings from input string value. Sub-string delimiter must be input parameter. <br>
+This demo demonstrates several different directions in solving next programming task in Oracle PLSQL language.
+### Task: Create stored procedure to return sub-strings from input string value. Sub-string delimiter must be input parameter. <br>
 Task description: Stored procedure should have next input parameters: 
 * STRING 
 * DELIMITER //any symbol or string 
