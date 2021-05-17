@@ -23,7 +23,7 @@ Solution gives several procedures: One iterative that shreds input string by del
 <br>
 ## Solution in Oracle PL/SQL procedural language of the database server:
 
-Start in SQLPlus sql script file (by @file.sql or 'start file.sql'):
+Start in SQLPlus sql, as connected user user with create packaga/procedure privilege, script file (by typing _@file.sql_ or _start file.sql_):
 * Solution1.sql
 
 Test results can be viewed in result spool file:
