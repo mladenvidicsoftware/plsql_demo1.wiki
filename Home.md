@@ -12,10 +12,10 @@ Task description: Stored procedure should have next input parameters:
 Example: <br>
 STRING => ‘one,two,three’, STRING => ‘e’, STRING_NUMBER => null 
 <br>
-Output has to be: ‘on’ ‘,two,thr’ ‘’
+Output has to be: <br>‘on’ <br>‘,two,thr’ <br>‘’
 <br>
 If STRING_NUMBER => 2, <br>
-output has to be: ‘,two,thr’ <br>
+output has to be: <br>‘,two,thr’ <br>
 Note:Result cannot have following '' in result, except it is part between two last successive delimitersthe at the end of the input string.
 <br>
 <br>
