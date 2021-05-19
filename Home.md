@@ -26,9 +26,9 @@ Solution gives several procedures:
 <br>
 ## Solution in PL/SQL procedural and object-oriented programming language of the Oracle database server:
 
-Step 1. Start SQLPlus and connect as an user user with _create procedure_ privilege. Start script file Solution1.sql (by typing _@Solution1.sql_ or _start Solution1.sql_).
+Step 1. Start SQLPlus and connect as an user user with _create procedure_ privilege. Start script file **Solution1.sql** (by typing **_@Solution1.sql_** or **_start Solution1.sql_**).
 
-Test results can be viewed in result spool file _Solution1_test_output_v2.sql_ .
+Test results can be viewed in result spool file **_Solution1_test_output_v2.sql_** .
 
 MV
 
