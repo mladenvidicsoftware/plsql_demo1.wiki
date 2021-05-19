@@ -30,6 +30,9 @@ Step 1. Start SQLPlus and connect as an user user with _create procedure_ privil
 
 Test results can be viewed in spool log file **_Solution1_test_output_v2.sql_** .
 
+## LICENCE: 
+The licensing rules from the 'license.txt' or '..\license.txt' file apply to this file, solution and its parts.
+
 MV
 
 
